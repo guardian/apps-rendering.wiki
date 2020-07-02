@@ -1,0 +1,1 @@
+# Mapi <-> apps-rendering thrift communication
