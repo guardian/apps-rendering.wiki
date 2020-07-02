@@ -2,6 +2,8 @@
 
 In very simple terms Bridget acts as a sort of API between the Apps Rendering and Swift codebases.
 
+An API between native layers (iOS, Android) and [Webview](https://github.com/guardian/apps-rendering).
+
 It converts the types and services conveniently into JavaScript and Swift automatically.
 The thrift files are published the thrift to NPM as a Package to be used, as well as a Swift Package.
 
