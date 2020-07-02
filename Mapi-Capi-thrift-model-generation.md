@@ -1,0 +1,1 @@
+# Mapi/Capi thrift model generation
