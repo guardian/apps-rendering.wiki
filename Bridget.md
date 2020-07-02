@@ -2,6 +2,9 @@
 
 In very simple terms Bridget acts as a sort of API between the Apps Rendering and Swift codebases.
 
+### Ensuring Type and Parameter Integrity
+We define all Types and Services in `native.thrift` to ensure Type and Parameter Integrity
+
 An API between native layers (iOS, Android) and [Webview](https://github.com/guardian/apps-rendering).
 
 It converts the types and services conveniently into JavaScript and Swift automatically.
@@ -20,11 +23,15 @@ Swift package can be installed with Swift Package Manager from [GitHub](https://
 ### Processes and Steps:
 Within our Bridget Repo in GitHub can be found a native.thrift, which is where we can construct Types and Services (functions).
 
+
+***
 ### Upon merging the Repo the following actions take place:
 1. A .yaml configuration file is created to instruct the publishing of the thrift file
 1. Bump Version pushed up tag created (for example package inc++ from 0.51 to 0.52
 1. generate-typescript-package - Publishes to NPM
 1. generate-swift-package - publishes to Bridget-Swift Repo to be used by swift
+
+***
 
 ### Example:
 Creating a Gallery Fucntion
