@@ -5,6 +5,8 @@ In very simple terms Bridget acts as a sort of API between the Apps Rendering an
 It converts the types and services conveniently into JavaScript and Swift automatically.
 The thrift files are published the thrift to NPM as a Package to be used, as well as a Swift Package.
 
+* Merging into master will automatically run the GitHub actions to publish packages
+
 This allows a "Bridge" to be created between Apps Rendering and Swift Client Side development in order to share these types and functions.
 
 ### Generated packages
