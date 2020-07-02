@@ -25,7 +25,7 @@ This is defined in the thrift file
 Once merged a package is created once published on NPM
 So when we npm install within apps-rendering it will install all the dependancies and packages required
 From apps-rendering/package.json - we update the version of "@guardian/bridget": "^0.64"
-We can then import and use the "AdSlot[]" function adding any logic with parameters such as Height, Width (as defined in the thrift)
+We can then import and use the "service Gallery" function adding any logic with parameters such as Height, Width (as defined in the thrift)
 The client side development can also take advantage of this Function taking into account and utilising the types as needed.
-In addition Swift can "call" the function and its further logic from apps-rendering.
+In addition Swift can "fetch" the function and its further logic from apps-rendering.
 
