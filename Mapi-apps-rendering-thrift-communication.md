@@ -4,22 +4,20 @@ Within this relationship we have a 2 way communication channel.
 
 ### Overview:
 * MAPI requests and fetches article/content data from CAPI.
-* This comes in the form of a BLOB (more on that here)
 * However MAPI also includes other necessary information as well as the content and 'bakes' it into the data.
+* This comes in the form of a BLOB (more on that here)
 * MAPI sends new form as a BLOB to apps-rendering
-* apps-rendering can then construct the HTML, CSS and JS using this data in rendered form for the Webview.
-* Then apps-rendering, provides the type definitions required to request an HTML page here: https://github.com/guardian/apps-rendering/blob/master/api-models/thrift/src/main/thrift/appsRendering.thrift
+* apps-rendering is then able to access the the data given this and then produce the relevant HTML, CSS and JS as necessary.
 
 Mapi fetches content from CAPI
 
 `import com.gu.contentapi.client.model.v1.ItemResponse`
 
 ## Mapi ---> apps-rendering:
-
+* Once MAPI has baked the article from CAPI as well as other data it serializes this data as a BLOB.
 * A Payload `.thrift` is sent to apps-rendering, as a BLOB, containing data values needed to construct a webview. 
-* Mapi has a sort of in built compiler which can deconstruct or read/write thrift data.
-* 
-* apps-rendering is then able to access the the data given this and then produce the relevant HTML, CSS and JS as necessary.
+* apps-rendering can then Deserialize the BLOB, in order to construct the HTML, CSS and JS using this data in rendered form for the Webview.
+* Now apps-rendering, provides the type definitions required to request an HTML page [here](https://github.com/guardian/apps-rendering/blob/master/api-models/thrift/src/main/thrift/appsRendering.thrift)
 
 ## apps-rendering ---> Mapi:
 HTML, CSS and JS is sent in rendered form back to Mapi
