@@ -2,6 +2,8 @@
 
 [apps-rendering/api-models/thrift/src/main/thrift/appsRendering.thrift](apps-rendering/api-models/thrift/src/main/thrift/appsRendering.thrift)
 
+[mobile-apps-api/mobile-item/app/controllers/RenderedItem.scala](mobile-apps-api/mobile-item/app/controllers/RenderedItem.scala)
+
 Within this relationship we have a 2 way communication channel.
 
 ### Overview:
