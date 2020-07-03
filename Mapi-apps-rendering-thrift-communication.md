@@ -1,5 +1,7 @@
 # Mapi <-> apps-rendering thrift communication
 
+[apps-rendering/api-models/thrift/src/main/thrift/appsRendering.thrift](apps-rendering/api-models/thrift/src/main/thrift/appsRendering.thrift)
+
 Within this relationship we have a 2 way communication channel.
 
 ### Overview:
