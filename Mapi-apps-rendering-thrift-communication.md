@@ -2,9 +2,13 @@
 
 Within this relationship we have a 2 way communication channel.
 
-* MAPI contains a thrift file which defines the keys and the values expected for an article (to be fetched from CAPI).
-* However it also includes other information as well as the content and bakes it into the code base.
-* Thrift generates a variety of code as needed (Scala, TS etc)
+### Overview:
+* MAPI requests and fetches article/content data from CAPI.
+* This comes in the form of a BLOB (more on that here)
+* However MAPI also includes other necessary information as well as the content and 'bakes' it into the data.
+* MAPI sends new form as a BLOB to apps-rendering
+* apps-rendering can then construct the HTML, CSS and JS using this data in rendered form for the Webview.
+* Then apps-rendering, provides the type definitions required to request an HTML page here: https://github.com/guardian/apps-rendering/blob/master/api-models/thrift/src/main/thrift/appsRendering.thrift
 
 Mapi fetches content from CAPI
 
@@ -12,8 +16,9 @@ Mapi fetches content from CAPI
 
 ## Mapi ---> apps-rendering:
 
-* A Payload is sent to apps=rendering as `.thrift`, as a BLOB, containing data values which were stripped from the CAPI. 
+* A Payload `.thrift` is sent to apps-rendering, as a BLOB, containing data values needed to construct a webview. 
 * Mapi has a sort of in built compiler which can deconstruct or read/write thrift data.
+* 
 * apps-rendering is then able to access the the data given this and then produce the relevant HTML, CSS and JS as necessary.
 
 ## apps-rendering ---> Mapi:
@@ -41,3 +46,11 @@ struct ItemResponse {
 
     3: optional i32 total
 ```
+
+
+
+
+
+
+# defines the keys and the values expected for an article (to be fetched from CAPI)
+# This is helped by `ThriftDeseriaziler.scala` to 
