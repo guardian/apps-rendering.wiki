@@ -1,5 +1,7 @@
 # Mapi/Capi thrift model generation
 
+[content-api-models/models/src/main/thrift/content/v1.thrift](content-api-models/models/src/main/thrift/content/v1.thrift)
+
 In order to aid scalability and efficiency in fetching/recieving data it was deemed more expedient not to use JSON format to get this data
 
 ### Overview:
