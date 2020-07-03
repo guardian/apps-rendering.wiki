@@ -2,9 +2,9 @@
 
 Within this relationship we have a 2 way communication channel.
 
-MAPI contains a thrift file which defines the keys and the values expected for an article (to be fetched from CAPI).
-However it also includes other information as well as the content and bakes it into the code base.
-Thrift generates a variety of code as needed (Scala, TS etc)
+* MAPI contains a thrift file which defines the keys and the values expected for an article (to be fetched from CAPI).
+* However it also includes other information as well as the content and bakes it into the code base.
+* Thrift generates a variety of code as needed (Scala, TS etc)
 
 Mapi fetches content from CAPI
 
@@ -12,7 +12,7 @@ Mapi fetches content from CAPI
 
 ## Mapi ---> apps-rendering:
 
-* A Payload is sent to apps=rendering as `.thrift`, in the form of BLOB containing data values which were stripped from the CAPI. 
+* A Payload is sent to apps=rendering as `.thrift`, as a BLOB, containing data values which were stripped from the CAPI. 
 * Mapi has a sort of in built compiler which can deconstruct or read/write thrift data.
 * apps-rendering is then able to access the the data given this and then produce the relevant HTML, CSS and JS as necessary.
 
