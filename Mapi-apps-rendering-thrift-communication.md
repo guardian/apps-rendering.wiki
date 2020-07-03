@@ -20,8 +20,9 @@ Mapi fetches content from CAPI
 * Now apps-rendering, provides the type definitions required to request an HTML page [here](https://github.com/guardian/apps-rendering/blob/master/api-models/thrift/src/main/thrift/appsRendering.thrift)
 
 ## apps-rendering ---> Mapi:
-HTML, CSS and JS is sent in rendered form back to Mapi
-Mapi can then pass this onto the client to the Webview
+* apps-rendering rendered the deserialized data in the form needed with any logic
+* HTML, CSS and JS is sent in rendered form back to Mapi
+* Mapi can then pass this onto the client to the Webview
 
 ***
 EXAMPLE `apps-rendering/itemResponse.js`
