@@ -6,3 +6,7 @@
 
 [content-api-models/models/src/main/thrift/content/v1.thrift](content-api-models/models/src/main/thrift/content/v1.thrift)
 
+[apps-rendering/api-models/thrift/src/main/thrift/appsRendering.thrift](apps-rendering/api-models/thrift/src/main/thrift/appsRendering.thrift)
+
+[mobile-apps-api/mobile-item/app/controllers/RenderedItem.scala](mobile-apps-api/mobile-item/app/controllers/RenderedItem.scala)
+
