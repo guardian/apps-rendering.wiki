@@ -49,11 +49,3 @@ struct ItemResponse {
 
     3: optional i32 total
 ```
-
-
-
-
-
-
-# defines the keys and the values expected for an article (to be fetched from CAPI)
-# This is helped by `ThriftDeseriaziler.scala` to 
