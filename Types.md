@@ -27,22 +27,23 @@ const enum Design {
 How is a 'type' detected?
 ### 1. A rendering request arrives to apps-rendering, within `item.ts` 
 
-CAPI is parsed in:
+- CAPI data is parsed in:
 ```
 const fromCapi = (context: Context) => (request: RenderingRequest): Item => {
 ```
-A Boolean value is generated through the hasSomeTag() 
-```
-const isComment =
-    hasSomeTag(['tone/comment', 'tone/letters']);
-```
-
+- checking CAPI data for appropriate tag id:
 The hasSomeTag() function looks at the tags ID within CAPI for the and returns a Boolean value if present
 ```
 const hasSomeTag = (tagIds: string[]) => (tags: Tag[]): boolean =>
     tags.some(tag => tagIds.includes(tag.id));
 ```
-
+- An example of an Opinion article:
+A Boolean value is generated through the hasSomeTag() 
+```
+const isComment =
+    hasSomeTag(['tone/comment', 'tone/letters']);
+```
+- In this case the if isComment returns True:
 ```
 else if (isComment(tags)) {
         const item = itemFieldsWithBody(context, request);
@@ -50,7 +51,7 @@ else if (isComment(tags)) {
             design: Design.Comment,
             ...item,
             pillar: item.pillar === Pillar.News ? Pillar.Opinion : item.pillar
-        };
 ```
+We can see design set to `design: Design.Comment` 
 
 
