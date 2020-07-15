@@ -1,12 +1,25 @@
 # @guardian/types
+Types are defined and quantified centrally to be used consistently across apps and dot-com rendering
+This sets out the definitions which allows us to refer to specific types of articles
 
 We can see a variety of Types used in Apps-Rendering - [here](https://github.com/guardian/apps-rendering/blob/master/src/format.ts)
 
-## One version:
+## Types Defined:
 Types of Articles: 
-In order to apply the appropriate format/styling for specific articles we first need to look `format.ts`
+In order to apply the appropriate format/styling for specific articles we first need to look `format.ts` [here](https://github.com/guardian/types/blob/master/Format.ts)
+
 Each article is a `**type**`. 
 ```
+// ----- Types ----- //
+
+const enum Pillar {
+    News,
+    Opinion,
+    Sport,
+    Culture,
+    Lifestyle,
+}
+
 const enum Design {
     Article,
     Media,
@@ -23,7 +36,34 @@ const enum Design {
     AdvertisementFeature,
     Interactive
 }
+
+const enum Display {
+    Standard,
+    Immersive,
+    Showcase,
+    NumberedList,
+    Column
+}
+
+interface Format {
+    pillar: Pillar;
+    design: Design;
+    display: Display;
+}
+
+
+// ----- Exports ----- //
+
+export {
+    Pillar,
+    Design,
+    Display,
+    Format,
+}
 ```
+
+Here Enums are used [more here](https://www.typescriptlang.org/docs/handbook/enums.html)
+
 How is a 'type' detected?
 ### 1. A rendering request arrives to apps-rendering, within `item.ts` 
 
