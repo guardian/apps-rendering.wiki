@@ -25,7 +25,7 @@ const enum Design {
 }
 ```
 How is a 'type' detected?
-1. A rendering request arrives to apps-rendering, within `item.ts` 
+### 1. A rendering request arrives to apps-rendering, within `item.ts` 
 
 CAPI is parsed in:
 ```
@@ -37,6 +37,7 @@ const isComment =
     hasSomeTag(['tone/comment', 'tone/letters']);
 ```
 
+The hasSomeTag() function looks at the tags ID within CAPI for the and returns a Boolean value if present
 ```
 const hasSomeTag = (tagIds: string[]) => (tags: Tag[]): boolean =>
     tags.some(tag => tagIds.includes(tag.id));
