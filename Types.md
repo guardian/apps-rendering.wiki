@@ -54,7 +54,7 @@ else if (isComment(tags)) {
 ```
 We can see design set to `design: Design.Comment` 
 
-2. Now we categorised the article as a `type` we are able to apply designs to it
+### 2. Now we categorised the article as a `type` we are able to apply designs to it
 
 - Within `img.ts` we can apply specific styling for that particular type of article.
 This means different types of articles can have specific design parameters for each.
