@@ -65,8 +65,9 @@ export {
 ```
 
 Here Enums are used [more here](https://www.typescriptlang.org/docs/handbook/enums.html)
+### Creating a create a set of distinct cases
 
-How is a 'type' detected?
+# How is a 'type' detected?
 ### 1. A rendering request arrives to apps-rendering, within `item.ts` 
 
 - CAPI data is parsed in:
