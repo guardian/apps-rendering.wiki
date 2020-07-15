@@ -2,7 +2,7 @@
 
 We can see a variety of Types used in Apps-Rendering - [here](https://github.com/guardian/apps-rendering/blob/master/src/format.ts)
 
-One version:
+## One version:
 Types of Articles: 
 In order to apply the appropriate format/styling for specific articles we first need to look `format.ts`
 Each article is a `**type**`. 
@@ -27,6 +27,20 @@ const enum Design {
 How is a 'type' detected?
 1. A rendering request arrives to apps-rendering, within `item.ts` 
 
+CAPI is parsed in:
+```
+const fromCapi = (context: Context) => (request: RenderingRequest): Item => {
+```
+A Boolean value is generated through the hasSomeTag() 
+```
+const isComment =
+    hasSomeTag(['tone/comment', 'tone/letters']);
+```
+
+```
+const hasSomeTag = (tagIds: string[]) => (tags: Tag[]): boolean =>
+    tags.some(tag => tagIds.includes(tag.id));
+```
 
 ```
 else if (isComment(tags)) {
@@ -38,7 +52,4 @@ else if (isComment(tags)) {
         };
 ```
 
-```
-const isComment =
-    hasSomeTag(['tone/comment', 'tone/letters']);
-```
+
