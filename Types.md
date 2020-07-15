@@ -9,6 +9,8 @@ Types of Articles:
 In order to apply the appropriate format/styling for specific articles we first need to look `format.ts` [here](https://github.com/guardian/types/blob/master/Format.ts)
 
 Each article is a `**type**`. 
+
+Defined in CAPI-Live as: `"id": "type/article",`
 ```
 // ----- Types ----- //
 
