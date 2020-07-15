@@ -1,6 +1,12 @@
 # @guardian/types
-Types are defined and quantified centrally to be used consistently across apps and dot-com rendering
-This sets out the definitions which allows us to refer to specific types of articles
+
+Dealing with all the ways an article can look... but how?
+
+Each articlke is a type, we have `live`, `media`, `analysis`, `comment` and more.
+
+Types are defined and quantified centrally to be used consistently across apps and dot-com rendering [https://github.com/guardian/types](https://github.com/guardian/types)
+
+This sets out the type definitions which allows us to refer to specific types of articles
 
 We can see a variety of Types used in Apps-Rendering - [here](https://github.com/guardian/apps-rendering/blob/master/src/format.ts)
 
