@@ -54,4 +54,36 @@ else if (isComment(tags)) {
 ```
 We can see design set to `design: Design.Comment` 
 
+2. Now we categorised the article as a `type` we are able to apply designs to it
+
+- Within `img.ts` we can apply specific styling for that particular type of article.
+This means different types of articles can have specific design parameters for each.
+
+for example:
+```
+const styles = (role: Option<Role>, format?: Format): SerializedStyles => {
+    const backgroundColour = () => {
+    switch (format?.design) {
+        case Design.Media:
+            return neutral[20];
+        case Design.Comment:
+            return neutral[86];
+        default:
+            return neutral[97];
+    }
+    };
+    // const backgroundColour = format?.design === Design.Media ? neutral[20] : neutral[97];
+    return pipe2(
+        role,
+        map(imageRole => imageRole),
+        withDefault(Role.HalfWidth),
+    ) === Role.Thumbnail ? css`color: ${neutral[60]};`
+        : css`
+            background-color: ${backgroundColour()};
+            ${darkModeCss`background-color: ${neutral[20]};`}
+            color: ${neutral[60]};
+        `;
+}
+```
+
 
