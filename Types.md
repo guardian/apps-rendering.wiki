@@ -202,4 +202,4 @@ These types are deciphered and detected at the point of apps-rendering reading a
 
 If we take the example of Comment type we can follow the path outlined in section 1.
 So in essence we are saying:
-****Does the article have a tagID of `tone/comment` making it a comment article.
+**Does the article have a tagID of `tone/comment` making it a comment article.**
