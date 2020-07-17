@@ -139,6 +139,8 @@ const styles = (role: Option<Role>, format?: Format): SerializedStyles => {
 
 ## 2. The types (programatically) that we have defined within `format.ts`
 
+Using an enum is simple: just access any member as a property off of the enum itself, and declare types using the name of the enum:
+
 ```
 // ----- Types ----- //
 
@@ -192,3 +194,10 @@ export {
 }
 ```
 
+Rather than using primitive types such as (number, string, boolean) we are defining the types ourselves.
+`const enum Design` is in effect stating:
+* Desing can only be of type `media` `comment` `live`
+Now what makes this slightly less obvious is the fact that we are defining these 'types' however it is unclear what they are.
+These types are deciphered and detected at the point of apps-rendering reading and detecting the tagId from CAPI (as described above).
+
+If we take the example of Comment type we can follow the path outlined in section 1.
