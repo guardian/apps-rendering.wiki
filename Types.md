@@ -201,3 +201,5 @@ Now what makes this slightly less obvious is the fact that we are defining these
 These types are deciphered and detected at the point of apps-rendering reading and detecting the tagId from CAPI (as described above).
 
 If we take the example of Comment type we can follow the path outlined in section 1.
+So in essence we are saying:
+****Does the article have a tagID of `tone/comment` making it a comment article.
