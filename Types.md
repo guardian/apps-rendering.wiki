@@ -136,6 +136,19 @@ const styles = (role: Option<Role>, format?: Format): SerializedStyles => {
         `;
 }
 ```
+This specific part of the code needs further inspection: `switch (format?.design) {
+        case Design.Media:`
+
+**`format.design`** 
+Is accessing the property Design on the Object format.
+
+```
+interface Format {  `<<<< Object Format`
+    pillar: Pillar;
+    design: Design;  `<<<< Property Design`
+    display: Display;
+}
+```
 
 ## 2. The types (programatically) that we have defined within `format.ts`
 
