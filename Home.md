@@ -8,8 +8,8 @@
 
 ### Design system use
 
-### Mapi/Capi thrift model generation
+### Mapi/Capi Thrift model generation
 
-### Mapi <-> apps-rendering thrift communication
+### Communication between Mapi and apps-rendering
 
 ### Supported articles
