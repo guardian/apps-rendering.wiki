@@ -1,16 +1,17 @@
-# Mapi/Capi thrift model generation
+# Mapi/Capi Thrift model generation
+
 
 [content-api-models/models/src/main/thrift/content/v1.thrift](content-api-models/models/src/main/thrift/content/v1.thrift)
 
-In order to aid scalability and efficiency in fetching/recieving data it was deemed more expedient not to use JSON format to get this data
+In order to aid scalability and efficiency in fetching/receiving data it was deemed more expedient not to use JSON format to get this data
 
 ### Overview:
 Mapi sends requests to CAPI in order to receive content (articles) as responses
 CAPI responds to MAPI with a BLOB file of structured data containing the article
-Mapi then recieves this data and bakes it into to other relevant data.
+Mapi then receives this data and bakes it into to other relevant data.
 
 ### Mapi ---> Capi:
-* Mapi recieves the URL request from the Load Balancer, sent from the clients browser.
+* Mapi receives the URL request from the Load Balancer, sent from the clients browser.
 * Sends HTTP request to Capi (a URL) for the required article.
 
 ### Capi ---> Mapi:
@@ -20,7 +21,7 @@ Mapi then recieves this data and bakes it into to other relevant data.
 * A Blob file is generated and sent back to Mapi
 
 
-The general use of the BLOB file is veey efficient and Throft allows for the data type structure of the content to be generated in any syntax necessary, be it TS or Scala
+The general use of the BLOB file is very efficient and Thrift allows for the data type structure of the content to be generated in any syntax necessary, be it TS or Scala
 
 
 
