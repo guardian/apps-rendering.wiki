@@ -8,8 +8,6 @@
 
 ### Design system use
 
-### `native://fontSize.css`
-
 ### Mapi/Capi thrift model generation
 
 ### Mapi <-> apps-rendering thrift communication
